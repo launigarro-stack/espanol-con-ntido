@@ -75,3 +75,42 @@ h1 { font-size: 1.9rem; margin: 0 0 6px; }
 .nota { background: #f3f3f3; border-radius: 10px; padding: 10px 16px; margin: 12px 0; font-size: 0.9rem; }
 .nota summary { cursor: pointer; font-weight: 700; color: #555; }
 .casillas label { display: block; padding: 4px 0; }
+/* Clase 1 rediseñada */
+.expectativas {
+  background: linear-gradient(135deg, #fff4e5, #eef2ff);
+  border: 2px dashed #f2784b;
+  border-radius: 16px;
+  padding: 18px 22px;
+  margin: 16px 0;
+}
+.expectativas .en { color: #4a5de8; font-weight: 700; font-size: 1.05rem; }
+
+.vocales { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; margin: 14px 0; }
+.vocal {
+  background: #fff; border-radius: 14px; padding: 12px 4px; text-align: center;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.12);
+}
+.vocal b { display: block; font-size: 2rem; color: #fff; border-radius: 10px; padding: 4px 0; margin-bottom: 6px; }
+.vocal:nth-child(1) b { background: #f2784b; }
+.vocal:nth-child(2) b { background: #3d5afe; }
+.vocal:nth-child(3) b { background: #1fa971; }
+.vocal:nth-child(4) b { background: #8e44ec; }
+.vocal:nth-child(5) b { background: #f2a14b; }
+.vocal span { font-size: 1.6rem; display: block; }
+.vocal small { color: #666; }
+
+table.cuadro { width: 100%; border-collapse: collapse; background: #fff; border-radius: 14px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+table.cuadro th { background: linear-gradient(90deg, #3d5afe, #4a8be8); color: #fff; padding: 10px; text-align: left; }
+table.cuadro td { padding: 10px; border-bottom: 1px solid #f0e8e0; }
+table.cuadro tr:last-child td { border-bottom: none; }
+
+.ejercicio { background: #fff; border: 2px solid #1fa971; border-radius: 16px; padding: 16px 20px; margin: 16px 0; }
+.ejercicio h3 { margin: 0 0 8px; color: #1fa971; }
+.ejercicio ol, .ejercicio ul { margin: 8px 0; padding-left: 22px; }
+.ejercicio li { margin: 6px 0; }
+.respuestas { background: #eaf8f1; border-radius: 10px; padding: 8px 14px; margin-top: 10px; font-size: 0.92rem; }
+.respuestas summary { cursor: pointer; font-weight: 700; color: #1fa971; }
+.molde { background: #fff4e5; border-radius: 12px; padding: 12px 16px; font-weight: 700; text-align: center; margin: 10px 0; }
+.nota .en, .nota { font-family: inherit; }
+
+@media (max-width: 480px) { .vocales { grid-template-columns: repeat(3, 1fr); } }
