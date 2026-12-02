@@ -51,3 +51,27 @@ h1 { font-size: 1.9rem; margin: 0 0 6px; }
 }
 .frase { font-weight: 700; color: #f2784b; }
 .volver { display: inline-block; margin-top: 30px; color: #4a5de8; text-decoration: none; font-weight: 600; }
+/* Agenda y bloques de clase */
+.agenda { background: #fff; border-radius: 14px; padding: 8px 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+.agenda div { display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid #f0e8e0; font-size: 0.95rem; }
+.agenda div:last-child { border-bottom: none; }
+.agenda span { color: #888; font-weight: 600; white-space: nowrap; margin-left: 12px; }
+
+.bloque { margin-top: 28px; }
+.bloque-titulo {
+  display: flex; justify-content: space-between; align-items: center;
+  color: #fff; padding: 10px 16px; border-radius: 12px; font-weight: 700;
+}
+.bloque-titulo small { background: rgba(255,255,255,0.25); padding: 2px 10px; border-radius: 20px; font-size: 0.8rem; }
+.b1 { background: linear-gradient(90deg, #f2784b, #f2a14b); }
+.b2 { background: linear-gradient(90deg, #3d5afe, #4a8be8); }
+.b3 { background: linear-gradient(90deg, #1fa971, #2d9be5); }
+.b4 { background: linear-gradient(90deg, #8e44ec, #c04bd8); }
+.b5 { background: linear-gradient(90deg, #f2784b, #8e44ec); }
+.b6 { background: linear-gradient(90deg, #1fa971, #7bc043); }
+
+.dialogo { background: #eef2ff; border-left: 5px solid #4a5de8; border-radius: 10px; padding: 12px 18px; margin: 12px 0; }
+.cultura { background: #fff4e5; border-left: 5px solid #f2784b; border-radius: 10px; padding: 12px 18px; margin: 12px 0; }
+.nota { background: #f3f3f3; border-radius: 10px; padding: 10px 16px; margin: 12px 0; font-size: 0.9rem; }
+.nota summary { cursor: pointer; font-weight: 700; color: #555; }
+.casillas label { display: block; padding: 4px 0; }
